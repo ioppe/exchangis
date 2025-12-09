@@ -129,12 +129,17 @@
             <scope>system</scope>
             <systemPath>${pom.basedir}/src/main/lib/Dm7JdbcDriver16.jar</systemPath>
         </dependency>
+        <!-- Migrated from Sybase to Azure SQL according to checklist item 1: Update library dependencies. -->
         <dependency>
-            <groupId>com.sybase</groupId>
-            <artifactId>jconn3</artifactId>
-            <version>1.0.0-SNAPSHOT</version>
-            <scope>system</scope>
-            <systemPath>${pom.basedir}/src/main/lib/jconn3-1.0.0-SNAPSHOT.jar</systemPath>
+            <groupId>com.microsoft.sqlserver</groupId>
+            <artifactId>mssql-jdbc</artifactId>
+            <version>12.8.1.jre8</version>
+        </dependency>
+        <!-- Migrated from Sybase to Azure SQL according to checklist item 4: Enable passwordless connection. -->
+        <dependency>
+            <groupId>com.azure</groupId>
+            <artifactId>azure-identity</artifactId>
+            <version>1.15.3</version>
         </dependency>
         <dependency>
             <groupId>ppas</groupId>
