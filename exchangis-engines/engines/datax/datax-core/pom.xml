@@ -130,10 +130,11 @@
             <systemPath>${pom.basedir}/src/main/lib/Dm7JdbcDriver16.jar</systemPath>
         </dependency>
         <!-- Migrated from Sybase to Azure SQL according to checklist item 1: Update library dependencies. -->
+        <!-- Updated to 12.10.0.jre8 to fix CVE-2025-59250 (HIGH severity) -->
         <dependency>
             <groupId>com.microsoft.sqlserver</groupId>
             <artifactId>mssql-jdbc</artifactId>
-            <version>12.8.1.jre8</version>
+            <version>12.10.0.jre8</version>
         </dependency>
         <!-- Migrated from Sybase to Azure SQL according to checklist item 4: Enable passwordless connection. -->
         <dependency>
